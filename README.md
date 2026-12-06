@@ -25,7 +25,7 @@
 <td align="center" width="200">
 <img src="https://img.icons8.com/fluency/96/000000/fire-element.png" width="48"/>
 <br><strong>Current Streak</strong>
-<br><code>111 days</code>
+<br><code>112 days</code>
 </td>
 <td align="center" width="200">
 <img src="https://img.icons8.com/fluency/96/000000/trophy.png" width="48"/>
@@ -68,7 +68,7 @@
 💎 Wednesday  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░  206 commits
 💚 Thursday   ██████████████████████████████  337 commits
 🎉 Friday     ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░  213 commits
-🌟 Saturday   ▒▒▒▒▒▒▒▒▒▒▒▒░░░░░░░░░░░░░░░░░░  143 commits
+🌟 Saturday   ▒▒▒▒▒▒▒▒▒▒▒▒░░░░░░░░░░░░░░░░░░  144 commits
 ☀️ Sunday     ▒▒▒▒▒▒▒▒░░░░░░░░░░░░░░░░░░░░░░   98 commits
 ```
 
@@ -80,7 +80,7 @@
 
 <div align="center">
 
-![Go](https://img.shields.io/badge/Go-52.5%25-blue?style=flat-square&logo=go) ![TypeScript](https://img.shields.io/badge/TypeScript-27.2%25-blue?style=flat-square&logo=typescript) ![JavaScript](https://img.shields.io/badge/JavaScript-13.5%25-blue?style=flat-square&logo=javascript) ![Elixir](https://img.shields.io/badge/Elixir-2.9%25-blue?style=flat-square&logo=elixir) ![Ruby](https://img.shields.io/badge/Ruby-1.7%25-blue?style=flat-square&logo=ruby)
+![Go](https://img.shields.io/badge/Go-51.6%25-blue?style=flat-square&logo=go) ![TypeScript](https://img.shields.io/badge/TypeScript-27.8%25-blue?style=flat-square&logo=typescript) ![JavaScript](https://img.shields.io/badge/JavaScript-13.8%25-blue?style=flat-square&logo=javascript) ![Elixir](https://img.shields.io/badge/Elixir-3.0%25-blue?style=flat-square&logo=elixir) ![Ruby](https://img.shields.io/badge/Ruby-1.7%25-blue?style=flat-square&logo=ruby)
 
 </div>
 
@@ -88,17 +88,16 @@
 <summary><b>📊 Detailed Breakdown</b></summary>
 
 ```text
-🔵 Go         ████████████████████░░░░░░░░░░░░░░░░░░░░  52.46%
-🔷 TypeScript ▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  27.24%
-🟨 JavaScript ▒▒▒▒▒░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  13.51%
-💧 Elixir     ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   2.89%
-💎 Ruby       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.68%
-🐍 Python     ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.46%
-🟢 Vim Script ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.44%
-💻 Makefile   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.14%
-🐚 Shell      ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.13%
-💻 Dockerfile ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.03%
-💻 Other      ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.02%
+🔵 Go         ████████████████████░░░░░░░░░░░░░░░░░░░░  51.55%
+🔷 TypeScript ▓▓▓▓▓▓▓▓▓▓▓░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  27.79%
+🟨 JavaScript ▒▒▒▒▒░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░  13.78%
+💧 Elixir     ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   2.95%
+💎 Ruby       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.72%
+🐍 Python     ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   1.49%
+🟢 Vim Script ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.45%
+💻 Makefile   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.12%
+🐚 Shell      ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.12%
+💻 Dockerfile ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.02%
 ```
 
 </details>
@@ -107,7 +106,7 @@
 
 <div align="center">
 
-<sub>📅 Last updated: Saturday, December 5, 2026 at 12:04 AM</sub>
+<sub>📅 Last updated: Sunday, December 6, 2026 at 12:05 AM</sub>
 
 <sub>⚡ Generated with [GitInsights](https://github.com/awcodify/GitInsights)</sub>
 
